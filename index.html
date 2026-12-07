@@ -44,9 +44,28 @@
       <div class="project-grid">
         <article class="project-card major"><div class="project-top"><span class="project-id">01 — FINTECH</span><span class="project-graphic payment">↗ <small>PAYMENT / FLOW</small></span></div><div><h3>PionPay</h3><p>Implemented payment request APIs, bank callbacks, and transaction reconciliation. Worked on idempotent payment handling and asynchronous delivery with RabbitMQ.</p><div class="tags"><span>NestJS</span><span>PostgreSQL</span><span>Redis</span><span>RabbitMQ</span></div><span class="project-label">Commercial project · Backend ownership</span></div></article>
         <article class="project-card"><div class="project-top"><span class="project-id">02 — POINT OF SALE</span><span class="graphic-circle cyan" aria-hidden="true">◈</span></div><div><h3>EMPOS</h3><p>Built multi-tenant POS APIs for stores, branches, and reporting. Implemented offline synchronization for store operations.</p><div class="tags"><span>NestJS</span><span>PostgreSQL</span><span>TypeORM</span><span>Redis</span></div><span class="project-label">EMPOS Tech · Backend development</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="project-id">03 — E-COMMERCE SEARCH</span><span class="graphic-circle cyan" aria-hidden="true">◈</span></div><div><h3>LLINK</h3><p>Built GraphQL APIs for the product catalog and integrated AWS OpenSearch for product search. Used Redis caching and AWS storage and messaging services to support catalog workflows.</p><div class="tags"><span>NestJS</span><span>GraphQL</span><span>OpenSearch</span><span>AWS</span></div><span class="project-label">AIARA · Backend development</span></div></article>
+        <article class="project-card" id="llink">
+          <div class="project-top"><span class="project-id">03 — E-COMMERCE SEARCH</span><span class="graphic-circle cyan" aria-hidden="true">◈</span></div>
+          <div>
+            <h3>LLINK</h3>
+            <p>Built GraphQL APIs for a product catalog and integrated AWS OpenSearch for keyword search, filters, and sorting over indexed products.</p>
+            <p><strong>System context:</strong> A NestJS monorepo with a catalog API, a separate marketplace integration app, and an SQS worker for asynchronous product updates.</p>
+            <div class="tags"><span>NestJS</span><span>GraphQL</span><span>AWS OpenSearch</span><span>Redis</span><span>SQS</span></div>
+            <span class="project-label">AIARA · Backend development</span>
+          </div>
+        </article>
         <article class="project-card"><div class="project-top"><span class="project-id">04 — CLOUD PLATFORM</span><span class="graphic-circle">◈</span></div><div><h3>PionCloud</h3><p>Developed APIs for VPS provisioning, orders, and instance lifecycle operations. Integrated infrastructure providers and Proxmox workflows.</p><div class="tags"><span>NestJS</span><span>REST APIs</span><span>Proxmox</span></div><span class="project-label">Commercial project · MVP backend</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="project-id">05 — REAL-TIME / GAME AI</span><span class="graphic-circle orange">⌘</span></div><div><h3>Connect Four Engine</h3><p>Built the game backend for matches and real-time events. Kept CPU-intensive move calculations in a separate solver service so it could scale independently of gameplay.</p><figure class="solver-flow"><figcaption>Matches stay on the game backend; the solver returns a move over gRPC.</figcaption><div class="solver-nodes" aria-hidden="true"><span>NestJS game server</span><span>↔ gRPC ↔</span><span>C# solver</span></div></figure><div class="tags"><span>NestJS</span><span>Socket.IO</span><span>Redis</span><span>gRPC</span></div><span class="project-label">Game backend and solver</span></div></article>
+        <article class="project-card" id="connect-four">
+          <div class="project-top"><span class="project-id">05 — REAL-TIME / MICROSERVICES</span><span class="graphic-circle orange" aria-hidden="true">⌘</span></div>
+          <div>
+            <h3>Connect Four Engine</h3>
+            <p>Built a NestJS game backend for match state and live Socket.IO updates, and moved CPU-intensive bot searches to a separate C# solver.</p>
+            <p><strong>Why split it:</strong> The game server owns the match; the solver only calculates moves. The solver caps queued work so a burst of bot requests cannot build an unbounded backlog, and its capacity can grow without scaling gameplay.</p>
+            <figure class="solver-flow"><figcaption>The game server sends the board position over gRPC; the solver returns the bot's move.</figcaption><div class="solver-nodes" aria-hidden="true"><span>NestJS game server</span><span>↔ gRPC ↔</span><span>C# solver</span></div></figure>
+            <div class="tags"><span>NestJS</span><span>Socket.IO</span><span>C#</span><span>gRPC</span><span>Docker</span></div>
+            <span class="project-label">Game backend and solver</span>
+          </div>
+        </article>
       </div>
       <div class="more-work" id="more-projects">
         <div class="section-top"><div><p class="kicker">ALSO BUILT</p><h2>More projects<span class="period">.</span></h2></div><p class="section-aside">Additional commercial, freelance, and independent work. Private source code is not linked.</p></div>
