@@ -4,3 +4,16 @@
 .more-work{margin-top:74px}.more-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.more-card{min-width:0;padding:21px 23px;border:1px solid #293b4d;border-radius:10px;background:#101c2a}.more-card h3{font-size:20px;letter-spacing:-.025em;margin:0 0 9px}.more-card p{color:var(--muted);font-size:13px;line-height:1.65;margin:0 0 10px}.more-tags{color:#b2c3d5;font-size:11px}.solver-flow{margin:0 0 15px;padding:12px;border:1px solid #385166;border-radius:6px;background:#101e2c}.solver-flow figcaption{color:var(--muted);font-size:11px;margin-bottom:9px}.solver-nodes{display:flex;flex-wrap:wrap;align-items:center;gap:5px 9px;font-size:11px;color:var(--cyan)}.solver-nodes span:nth-child(odd){padding:3px 7px;border:1px solid #456b77;border-radius:4px;color:var(--ink)}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:900px){.more-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:690px){.more-work{margin-top:50px}.more-grid{grid-template-columns:1fr}.bottom-nodes{max-width:100%;gap:6px}.diagram-node.mini{width:auto;min-width:0;flex:1;padding-inline:5px}.project-top{gap:10px}.graphic-circle{flex:none}.project-card{min-width:0}}
+
+/* Keep release links distinct and easy to tap, even in narrow game cards. */
+.game-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-top:16px}
+.game-action{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0;min-height:44px;padding:9px 12px;border:1px solid #536a82;border-radius:8px;background:#152537;color:var(--ink);font-size:13px;font-weight:700;line-height:1.35}
+.game-action span:first-child{min-width:0;overflow-wrap:anywhere}
+.game-action span[aria-hidden]{flex:none}
+.game-action:hover{background:#233a51;border-color:#8ba6c1}
+.game-action-primary{background:var(--accent);border-color:var(--accent);color:#101a08}
+.game-action-primary:hover{background:#ddffae;border-color:#ddffae}
+.game-action:focus-visible,.game-case-link:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.more-card .game-link-note{margin:0;padding:0 2px;font-size:12px;line-height:1.45}
+.game-case-link{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 2px;color:var(--accent);font-size:13px;font-weight:700;line-height:1.45;text-decoration:underline;text-underline-offset:3px}
+.game-case-link:hover{color:var(--ink)}
