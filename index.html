@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./styles.css?v=game-actions" />
 </head>
 <body>
   <div class="grain"></div>
@@ -82,13 +82,24 @@
     <section class="section wrap" id="game-projects" aria-labelledby="game-projects-title">
       <div class="section-top"><div><p class="kicker">GAME DEVELOPMENT</p><h2 id="game-projects-title">Game projects<span class="period">.</span></h2></div><p class="section-aside">My contributions to released and in-development games, from Cocos clients to real-time multiplayer systems.</p></div>
       <div class="more-grid">
-          <article class="more-card"><h3>Four in a row: Online Duel</h3><p>Cross-platform Connect Four game released on Android, iOS, Facebook and TikTok. Built turn-based match logic, bot integration, real-time game events, and match administration tools at VIVU.</p><span class="more-tags">NestJS · MongoDB · Socket.IO</span><div class="project-links"><a href="https://play.google.com/store/apps/details?id=com.fplay.connect4" target="_blank" rel="noopener noreferrer">View on Google Play ↗</a><a href="https://www.tiktok.com/minis/8XrOp4YVVkj" target="_blank" rel="noopener noreferrer">TikTok Mini Game (sign-in may be required) ↗</a></div></article>
-          <article class="more-card"><h3>ClubWPT Gold</h3><p>Worked on gameplay rules, anti-cheat logic, and player compensation workflows.</p><span class="more-tags">Cocos2d-x · Freelance</span><div class="project-links"><a href="https://clubwptgold.com/" target="_blank" rel="noopener noreferrer">Product website (regional access may vary) ↗</a></div></article>
+          <article class="more-card" id="four-in-a-row"><h3>Four in a row: Online Duel</h3><p>Cross-platform Connect Four game released on Android, iOS, Facebook and TikTok. Built turn-based match logic, bot integration, real-time game events, and match administration tools at VIVU.</p><span class="more-tags">NestJS · MongoDB · Socket.IO</span>
+            <div class="game-actions">
+              <a class="game-action game-action-primary" href="https://play.google.com/store/apps/details?id=com.fplay.connect4" target="_blank" rel="noopener noreferrer"><span>View on Google Play</span><span aria-hidden="true">↗</span></a>
+              <a class="game-action" href="https://www.tiktok.com/minis/8XrOp4YVVkj" target="_blank" rel="noopener noreferrer" aria-describedby="game-tiktok-note"><span>Open on TikTok</span><span aria-hidden="true">↗</span></a>
+              <p class="game-link-note" id="game-tiktok-note">TikTok may ask you to sign in.</p>
+              <a class="game-case-link" href="#connect-four">Read the engine case study <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="more-card"><h3>ClubWPT Gold</h3><p>Worked on gameplay rules, anti-cheat logic, and player compensation workflows.</p><span class="more-tags">Cocos2d-x · Freelance</span>
+            <div class="game-actions">
+              <a class="game-action" href="https://clubwptgold.com/" target="_blank" rel="noopener noreferrer" aria-describedby="game-region-note"><span>Visit product website</span><span aria-hidden="true">↗</span></a>
+              <p class="game-link-note" id="game-region-note">Availability may vary by region.</p>
+            </div>
+          </article>
           <article class="more-card"><h3>Midcore game at VTC Mobile</h3><p>Developed and maintained game client features in Cocos Creator. Also fixed game-server routing issues and built an internal tool to track and manage bugs. No public build is available.</p><span class="more-tags">Cocos Creator 3.x · TypeScript · Game client</span></article>
           <article class="more-card" id="sheepbattle"><h3>SheepBattle</h3><p>Worked on the backend of a real-time multiplayer Facebook game. Supported matchmaking, match-room lifecycle and gameplay events between the client and server.</p><span class="more-tags">VIVU · NestJS · Socket.IO · Redis</span></article>
           <article class="more-card" id="chibidoll"><h3>ChibiDoll</h3><p>Built social and multiplayer backend features for a dress-up game with mini-games. Worked on following, post ranking, comment notifications, real-time private chat with unread counts, and mini-game room state.</p><span class="more-tags">VIVU · NestJS · Socket.IO · MongoDB · Redis</span></article>
       </div>
-      <div class="project-links"><a href="#connect-four">Read the Connect Four engine case study ↗</a></div>
     </section>
     <section class="expertise-section" id="expertise"><div class="wrap"><div class="section-top"><div><p class="kicker">02 / ENGINEERING TOOLKIT</p><h2>Depth over buzzwords<span class="period">.</span></h2></div><p class="section-aside">The technologies and engineering problems I work with in real projects.</p></div><div class="expertise-grid"><div class="expertise-card"><span class="expertise-number">01</span><h3>Backend & APIs</h3><p>Node.js, TypeScript, NestJS, RESTful APIs, authentication, service integration, application architecture.</p></div><div class="expertise-card"><span class="expertise-number">02</span><h3>Data & Messaging</h3><p>PostgreSQL, Redis, RabbitMQ, asynchronous jobs, transactional consistency, caching and idempotency patterns.</p></div><div class="expertise-card"><span class="expertise-number">03</span><h3>Infrastructure</h3><p>Docker, GitLab CI/CD, Nginx, Linux, Cloudflare, GCP VMs; hands-on Kubernetes/K3s fundamentals.</p></div><div class="expertise-card"><span class="expertise-number">04</span><h3>Realtime & Clients</h3><p>Socket.IO, WebSocket, Cocos Creator, game state synchronization, client/server integration and performance profiling.</p></div></div></div></section>
     <section class="section wrap experience-section" id="experience" aria-labelledby="experience-title">
