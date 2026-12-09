@@ -42,10 +42,48 @@
     <section class="section wrap" id="work" aria-labelledby="work-title">
       <div class="section-top"><div><p class="kicker">01 / SELECTED WORK</p><h2 id="work-title">Backend projects<span class="period">.</span></h2></div><p class="section-aside">What I built across payments, e-commerce, infrastructure, and real-time services.</p></div>
       <div class="project-grid">
-        <article class="project-card major"><div class="project-top"><span class="project-id">01 — FINTECH</span><span class="project-graphic payment">↗ <small>PAYMENT / FLOW</small></span></div><div><h3>PionPay</h3><p>Implemented payment request APIs, bank callbacks, and transaction reconciliation. Worked on idempotent payment handling and asynchronous delivery with RabbitMQ.</p><div class="tags"><span>NestJS</span><span>PostgreSQL</span><span>Redis</span><span>RabbitMQ</span></div><span class="project-label">Commercial project · Backend ownership</span><div class="project-links"><a href="https://pionpay.vn/" target="_blank" rel="noopener noreferrer">Product website ↗</a></div></div></article>
-        <article class="project-card"><div class="project-top"><span class="project-id">02 — POINT OF SALE</span><span class="graphic-circle cyan" aria-hidden="true">◈</span></div><div><h3>EMPOS</h3><p>Built multi-tenant POS APIs for stores, branches, and reporting. Implemented offline synchronization for store operations.</p><div class="tags"><span>NestJS</span><span>PostgreSQL</span><span>TypeORM</span><span>Redis</span></div><span class="project-label">EMPOS Tech · Backend development</span></div></article>
+        <article class="project-card major" id="pionpay">
+          <div class="project-top"><span class="project-id">01 — FINTECH</span><span class="project-graphic payment" aria-hidden="true">↗ <small>PAYMENT / FLOW</small></span></div>
+          <div>
+            <h3>PionPay</h3>
+            <p><strong>Role:</strong> Backend Developer at PionGroup · Apr–Oct 2026 (employment period)</p>
+            <p><strong>Product:</strong> Merchants create and track payment requests on their sites. Bank transfer notifications are matched to those requests, and merchants receive status updates.</p>
+            <p><strong>My contribution:</strong> Built merchant APIs to create, track, and cancel payment requests, and worked on multi-bank callbacks and transaction reconciliation. Handled duplicate events and partial payments, and used RabbitMQ to deliver merchant updates in the background.</p>
+            <div class="tags" aria-label="Technology stack"><span>TypeScript</span><span>NestJS</span><span>PostgreSQL</span><span>Redis</span><span>RabbitMQ</span></div>
+            <div class="project-links"><a href="https://pionpay.vn/" target="_blank" rel="noopener noreferrer">Product website ↗</a></div>
+          </div>
+        </article>
+        <article class="project-card" id="medpulse">
+          <div class="project-top"><span class="project-id">02 — WEB / AI AUTOMATION</span><span class="graphic-circle cyan" aria-hidden="true">◈</span></div>
+          <div>
+            <h3>MedPulse · Nhịp Sống Khỏe</h3>
+            <p><strong>Role:</strong> Full-stack development · Sep–Oct 2026</p>
+            <p><strong>Product:</strong> A Vietnamese health-content website and editorial CMS. The newsroom collects sources, prepares AI-assisted drafts, and supports editing, preview, and scheduled publishing.</p>
+            <p><strong>My contribution:</strong> Implemented newsroom automation and article publishing across the NestJS backend and Next.js frontend. Worked on how reviewed articles are selected and shown on the public site, and configured GitLab CI/CD for both apps.</p>
+            <figure class="solver-flow"><figcaption>Editorial workflow: source collection → AI-assisted draft → review and checks → publish</figcaption></figure>
+            <div class="tags" aria-label="Technology stack"><span>Next.js</span><span>TypeScript</span><span>NestJS</span><span>PostgreSQL</span><span>RabbitMQ</span><span>Cloudflare R2</span></div>
+            <div class="project-links"><a href="https://nhipsongkhoe.com.vn/" target="_blank" rel="noopener noreferrer">Product website ↗</a></div>
+            <p class="game-link-note">The public site may be temporarily unavailable.</p>
+          </div>
+        </article>
+        <article class="project-card" id="connect-four">
+          <div class="project-top"><span class="project-id">03 — REAL-TIME / MICROSERVICES</span><span class="graphic-circle orange" aria-hidden="true">⌘</span></div>
+          <div>
+            <h3>Connect Four Engine</h3>
+            <p><strong>Role:</strong> Game backend and solver development · Oct–Dec 2026 (engine work)</p>
+            <p><strong>Product:</strong> The real-time backend for Four in a Row: Online Duel. Players can play live matches or face a bot.</p>
+            <p><strong>My contribution:</strong> Built match-state logic and live Socket.IO updates in NestJS. Moved CPU-heavy bot searches into a separate C# solver called over gRPC, so solver capacity can grow without running more game servers.</p>
+            <figure class="solver-flow"><figcaption>The game server sends the board position over gRPC; the solver returns the bot's move.</figcaption><div class="solver-nodes" aria-hidden="true"><span>NestJS game server</span><span>↔ gRPC ↔</span><span>C# solver</span></div></figure>
+            <div class="tags" aria-label="Technology stack"><span>TypeScript</span><span>NestJS</span><span>Socket.IO</span><span>MongoDB</span><span>C#</span><span>gRPC</span><span>Docker</span></div>
+            <div class="game-actions">
+              <a class="game-action game-action-primary" href="https://play.google.com/store/apps/details?id=com.fplay.connect4" target="_blank" rel="noopener noreferrer"><span>View on Google Play</span><span aria-hidden="true">↗</span></a>
+              <a class="game-case-link" href="#four-in-a-row">See the released game and TikTok link <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card"><div class="project-top"><span class="project-id">04 — POINT OF SALE</span><span class="graphic-circle cyan" aria-hidden="true">◈</span></div><div><h3>EMPOS</h3><p>Built multi-tenant POS APIs for stores, branches, and reporting. Implemented offline synchronization for store operations.</p><div class="tags"><span>NestJS</span><span>PostgreSQL</span><span>TypeORM</span><span>Redis</span></div><span class="project-label">EMPOS Tech · Backend development</span></div></article>
         <article class="project-card" id="llink">
-          <div class="project-top"><span class="project-id">03 — E-COMMERCE SEARCH</span><span class="graphic-circle cyan" aria-hidden="true">◈</span></div>
+          <div class="project-top"><span class="project-id">05 — E-COMMERCE SEARCH</span><span class="graphic-circle cyan" aria-hidden="true">◈</span></div>
           <div>
             <h3>LLINK</h3>
             <p>Built GraphQL APIs for a product catalog and integrated AWS OpenSearch for keyword search, filters, and sorting over indexed products.</p>
@@ -54,18 +92,7 @@
             <span class="project-label">AIARA · Backend development</span>
           </div>
         </article>
-        <article class="project-card"><div class="project-top"><span class="project-id">04 — CLOUD PLATFORM</span><span class="graphic-circle">◈</span></div><div><h3>PionCloud</h3><p>Developed APIs for VPS provisioning, orders, and instance lifecycle operations. Integrated infrastructure providers and Proxmox workflows.</p><div class="tags"><span>NestJS</span><span>REST APIs</span><span>Proxmox</span></div><span class="project-label">Commercial project · MVP backend</span><p><small>Original product site: pioncloud.vn (availability unverified).</small></p></div></article>
-        <article class="project-card" id="connect-four">
-          <div class="project-top"><span class="project-id">05 — REAL-TIME / MICROSERVICES</span><span class="graphic-circle orange" aria-hidden="true">⌘</span></div>
-          <div>
-            <h3>Connect Four Engine</h3>
-            <p>Built a NestJS game backend for match state and live Socket.IO updates, and moved CPU-intensive bot searches to a separate C# solver.</p>
-            <p><strong>Why split it:</strong> The game server owns the match; the solver only calculates moves. The solver caps queued work so a burst of bot requests cannot build an unbounded backlog, and its capacity can grow without scaling gameplay.</p>
-            <figure class="solver-flow"><figcaption>The game server sends the board position over gRPC; the solver returns the bot's move.</figcaption><div class="solver-nodes" aria-hidden="true"><span>NestJS game server</span><span>↔ gRPC ↔</span><span>C# solver</span></div></figure>
-            <div class="tags"><span>NestJS</span><span>Socket.IO</span><span>C#</span><span>gRPC</span><span>Docker</span></div>
-            <span class="project-label">Game backend and solver</span>
-          </div>
-        </article>
+        <article class="project-card"><div class="project-top"><span class="project-id">06 — CLOUD PLATFORM</span><span class="graphic-circle">◈</span></div><div><h3>PionCloud</h3><p>Developed APIs for VPS provisioning, orders, and instance lifecycle operations. Integrated infrastructure providers and Proxmox workflows.</p><div class="tags"><span>NestJS</span><span>REST APIs</span><span>Proxmox</span></div><span class="project-label">Commercial project · MVP backend</span><p><small>Original product site: pioncloud.vn (availability unverified).</small></p></div></article>
       </div>
       <div class="more-work" id="more-projects">
         <div class="section-top"><div><p class="kicker">ALSO BUILT</p><h2>More projects<span class="period">.</span></h2></div><p class="section-aside">Additional commercial, freelance, and independent work. Private source code is not linked.</p></div>
@@ -74,7 +101,6 @@
           <article class="more-card"><h3>TunProxy</h3><p>Implemented electronic contract workflows and integrated the PionPay gateway into a Java backend.</p><span class="more-tags">Java · Spring Boot</span></article>
           <article class="more-card"><h3>Coviecroi</h3><p>Built recruitment workflows, authentication, and role-based permissions for recruiters and companies.</p><span class="more-tags">NestJS · Prisma</span></article>
           <article class="more-card"><h3>CCLIME</h3><p>Built salon management APIs for appointments, memberships, and promotions. Designed schemas and maintained migrations.</p><span class="more-tags">NestJS · TypeORM · MySQL</span></article>
-          <article class="more-card"><h3>MedPulse</h3><p>Built a health-content platform with AI-assisted publishing, content ingestion, and cloud object storage.</p><span class="more-tags">Next.js · RabbitMQ · Cloudflare R2</span><div class="project-links"><a href="https://nhipsongkhoe.com.vn" target="_blank" rel="noopener noreferrer">Live website ↗</a></div></article>
           <article class="more-card"><h3>Employee management at MISA</h3><p>Developed employee management functionality for a web application.</p><span class="more-tags">ASP.NET Core Web API · Vue.js · MySQL</span></article>
         </div>
       </div>
